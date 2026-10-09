@@ -1726,7 +1726,11 @@ pointer_to_sound_data:
 section '.wndcls' data readable writeable executable align 1
 window_class_and_name:
 
-	DB 'EDIT', 0, 0, 0, 0
+	DB 'EDIT', 0, 0, 0, 0		; 'EDIT' IS BEST FOR COMPRESSION RATE BUT UNFORTUNATELY
+					; YOU CAN THEN TYPE LETTERS FROM KEYBOARD AND SEE THEM
+					; IN UPPER-LEFT CORNER. COULD BE CHANGED TO 'STATIC'
+					; THEN THIS PROBLEM IS SOLVED BY THE COST OF SEVERAL
+					; ADDITIONAL COMPRESSED BYTES
 
 section '.pxlstr' data readable writeable executable align 1
 
